@@ -1,6 +1,6 @@
 # PCB-Ornament
 
-![3dfront](.ss/3dfront.png)
+![3dfront](ss/3dfront.png)
 
 This is a 555 LED Chaser that flashes 10 LEDs in a sequence of a sword. It uses a 4017 IC to drive the LEDs and is fully custom mode by me in KiCad using Guide provided by Advent Hackclub and a crunch of me creativity which lacks in Hardware :P. It also functions as a Keychain, ornament to hang on your backpack or etc things ! - maybe a Christmas tree too.
 
