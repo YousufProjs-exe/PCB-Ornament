@@ -7,16 +7,16 @@ This is a 555 LED Chaser that flashes 10 LEDs in a sequence of a sword. It uses 
 ## See how it looks -> 
 
 ### PCB -
-![pcb](.ss/pcb.png)
+![pcb](ss/pcb.png)
 
 ### SCH -
-![pcb](.ss/sch.png)
+![pcb](ss/sch.png)
 
 ### 3D Front -
-![pcb](.ss/3dfront.png)
+![pcb](ss/3dfront.png)
 
 ### 3D Back -
-![pcb](.ss/3dback.png)
+![pcb](ss/3dback.png)
 
 ## BOM 
 Bill of Materials 
